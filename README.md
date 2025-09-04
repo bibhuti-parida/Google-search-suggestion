@@ -1,3 +1,12 @@
+# Google Search Suggestions Clone
+
+A mini React project that mimics Google’s search suggestion functionality. Start typing in the search bar to see dynamic suggestions and click the arrow icon to fill in the input.
+
+##  Live Demo
+
+Check out the live demo here: [https://goosrcsugg.ccbp.tech/](https://goosrcsugg.ccbp.tech/)
+
+---
 In this project, let's build a **Google Search Suggestions** app by applying the concepts we have learned till now.
 
 ### Refer to the image below:
